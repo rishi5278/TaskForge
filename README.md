@@ -61,10 +61,8 @@ TO-DO/
 ---
 
 # 📸 Application Workflow
-![DISPLAY](<Screenshot 2026-06-19 175442.png>)
-![ADDING WINDOW](<../Screenshot 2026-06-19 175342.png>)
-![DRAG HIGHLIGHTING](<Screenshot 2026-06-19 175417.png>)
-![CONSOLE DATA SHOW](<Screenshot 2026-06-19 175537.png>)
+]<img width="1913" height="911" alt="Screenshot 2026-06-19 175442" src="https://github.com/user-attachments/assets/b2149192-2221-4d50-ac63-c8b1aa8753cb" />
+<img width="1908" height="912" alt="Screenshot 2026-06-19 175342" src="https://github.com/user-attachments/assets/82244a7f-ad4d-4d41-a37b-9e67ed7518b1" />
 
 
 
